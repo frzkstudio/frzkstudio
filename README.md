@@ -1,84 +1,23 @@
-# Data Science and Data Analysis Portfolio
+<img src="./profile.svg" width="100%" alt="Farhan Rizki Ridlabillah — Automation and Data">
 
-Welcome to my Data Science and Data Analysis Portfolio! This repository showcases my work in the fields of data science and data analysis. Each project is organized into its own directory and includes detailed documentation, code, and any relevant datasets.
+[LinkedIn](https://www.linkedin.com/in/farhanrzki/) · [Portfolio in Bahasa Indonesia](https://github.com/frzkstudio/portofolio) · [Email](mailto:frzkstudio@gmail.com)
 
+I build **Python and TypeScript** tools for media production and data processing. I started in architectural drafting, turning 3D models into construction drawings. These days I work on problems like keeping captions in sync after an edit and making dashboards handle API limits gracefully.
 
-## Table of Contents
+## Selected projects
 
-- [Projects](#projects)
-- [Presentation](#powerpoint-presentation)
-- [About Me](#about-me)
-- [Contact Information](#contact-information)
+Each demo runs locally with sample data. No service account or API key is required.
 
----
+| Project | What the demo shows | Built with |
+|---|---|---|
+| [Media Caption Pipeline](https://github.com/frzkstudio/media-caption-pipeline) | Keeps subtitles aligned when a 250 ms pause separates two audio clips. | Python, FFmpeg |
+| [RPC Monitor](https://github.com/frzkstudio/cross-chain-rpc-monitor) | Combines duplicate requests and retries after HTTP 429. Four reads take two simulated network calls. | TypeScript, Node.js |
+| [Browser Workflow Panel](https://github.com/frzkstudio/browser-workflow-panel) | Tracks a four-stage media job in a draggable panel with pause, resume, and reset controls. | JavaScript, Chrome MV3 |
+| [Solana Liquidity Graph](https://github.com/frzkstudio/solana-liquidity-graph) | Finds round trips through a graph without reusing a pool. Changing the hop limit reveals different routes. | TypeScript, DFS |
+| [Arc LP Preview](https://github.com/frzkstudio/arc-lp-preview) | Compares asset amounts at three price points using fixed-point arithmetic. | TypeScript, BigInt |
 
-## Projects
+## Data analysis and machine learning
 
-### Project 1: Machine Learning Classification - Credit Risk Scoring
-
-- **Description:** Developed a machine learning model to predict credit risk scoring.
-- **Tools/Technologies Used:** Python, scikit-learn, pandas, matplotlib, seaborn.
-- **Skills Demonstrated:** Classification, feature engineering, model evaluation.
-- [Link to Project Folder](https://github.com/frzkstudio/ML_Credit_Risk_Scoring)
-
-
-### Project 2: Kimia Farma Sales Analysis Dashboard
-
-- **Description:** Developed an interactive dashboard to visualize and analyze sales data for Kimia Farma business.
-- **Tools/Technologies Used:** Google Data Studio, SQL.
-- **Skills Demonstrated:** Data visualization, dashboard creation, SQL queries.
-- [Link to Project Folder](https://github.com/frzkstudio/Sales_Analysis_Dashboard)
-
-### Project 3: Machine Learning Natural Language Processing (NLP) for Sentiment Analysis
-
-- **Description:** Conducted sentiment analysis on customer reviews using NLP techniques and built a sentiment classification model.
-- **Tools/Technologies Used:** Python, NLTK, scikit-learn.
-- **Skills Demonstrated:** NLP, text preprocessing, model building, and vizualisation.
-- [Link to Project Folder](https://github.com/frzkstudio/ML_NLP_Sentiment_Analysis/tree/main)
-
-### Project 4: Machine Learning Forecasting Stock Price Prediction
-- **Description**: Developed a machine learning model to predict stock prices based on historical data. Evaluated the model's performance for investment decision-making.
-- **Tools/Technologies Used**: Python, scikit-learn, pandas, matplotlib.
-- **Skills Demonstrated**: Time series forecasting, feature engineering, model evaluation.
-- [Link to Project Folder](https://github.com/frzkstudio/ML_Forecasting_Predict_Stock_Prices/tree/main)
-
-### Project 5: Machine Learning Classification - Holiday Package Prediction
-- **Description**: This project focuses on machine learning classification to predict holiday package bookings based on customer data.
-- **Tools/Technologies Used**: Python, Jupyter Notebook, Scikit-learn
-- **Skills Demonstrated**: Data preprocessing, model building, evaluation
-- [Link to Project Folder](https://github.com/frzkstudio/Holiday_Package_Prediction/tree/main)
-
-<!--
-### Project 6: Analyzing eCommerce Business Performance Using SQL
-- **Description**: Conducted an in-depth analysis of eCommerce business performance by leveraging SQL. Explored data, extracted insights, and generated actionable recommendations for improving business strategies.
-- **Tools/Technologies Used**: SQL, database management, data exploration, query optimization.
-- **Skills Demonstrated**: Data analysis, SQL queries, data extraction, business insights, strategic recommendations.
-- [Link to Project Folder](https://github.com/frzkstudio/Analyze_eCommerce_Performance_Using_SQL/tree/main)
--->
-
-<!-- Add more projects as needed -->
-
----
-
-## PowerPoint Presentation
-
-For simplicity, I have a collection of PowerPoint presentations covering various project data science and data analysis. You can find them in the [Google Drive](https://drive.google.com/drive/folders/1nyTzPecrcD1shKr6bPATtHKnwcMu-6XZ?usp=sharing) directory.
-
----
-
-## About Me
-
-I am a passionate data enthusiast with a background in computer science and a strong interest in solving real-world problems using data. My journey in data science has led me to work on various projects, from predictive modeling to data visualization.
-
-I am constantly looking to expand my knowledge and skills in data science and collaborate on exciting projects.
-
----
-
-## Contact Information
-
-- **Email:** frzkstudio@gmail.com
-- **LinkedIn:** [Farhan Rizki](https://www.linkedin.com/in/farhanrzki/)
-
-Feel free to explore the projects and reach out to me if you have any questions or would like to collaborate on a project.
-
-Thank you for visiting my portfolio!
+- **Classification** · [Credit risk scoring](https://github.com/frzkstudio/ML_Credit_Risk_Scoring) and [holiday package bookings](https://github.com/frzkstudio/holiday_package_prediction)
+- **Text and time series** · [Sentiment analysis](https://github.com/frzkstudio/ML_NLP_Sentiment_Analysis) and [stock price forecasting](https://github.com/frzkstudio/ML_Forecasting_Predict_Stock_Prices)
+- **Business intelligence** · [Kimia Farma sales dashboard](https://github.com/frzkstudio/Sales_Analysis_Dashboard)

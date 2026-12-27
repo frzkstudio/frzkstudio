@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 242" width="1280" height="242" role="img" aria-labelledby="title">
+  <title id="title">Farhan Rizki Ridlabillah | Automation and Data</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="0.1">
+      <stop stop-color="#0d2033"/><stop offset="1" stop-color="#123c4a"/>
+    </linearGradient>
+    <linearGradient id="wave" x2="1" y2="0.25">
+      <stop stop-color="#72d1ff"/><stop offset=".47" stop-color="#70f0cf"/><stop offset="1" stop-color="#3da5ee"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 36V0H36" fill="none" stroke="#b3e6ef" stroke-opacity=".14" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="242" fill="url(#base)"/>
+  <rect x="666" width="614" height="242" fill="url(#grid)"/>
+  <g fill="none" stroke-width="1.8">
+    <path d="M770 276 C910 214 838 -14 996 45 S1168 218 1290 -31" stroke="url(#wave)"/>
+    <path d="M777 281 C917 212.75 845 -9 1003 50 S1175 216 1297 -36" stroke="url(#wave)"/>
+    <path d="M784 286 C924 211.5 852 -4 1010 55 S1182 214 1304 -41" stroke="url(#wave)"/>
+    <path d="M791 291 C931 210.25 859 1 1017 60 S1189 212 1311 -46" stroke="url(#wave)"/>
+    <path d="M798 296 C938 209 866 6 1024 65 S1196 210 1318 -51" stroke="url(#wave)"/>
+    <path d="M805 301 C945 207.75 873 11 1031 70 S1203 208 1325 -56" stroke="url(#wave)"/>
+    <path d="M812 306 C952 206.5 880 16 1038 75 S1210 206 1332 -61" stroke="url(#wave)"/>
+    <path d="M819 311 C959 205.25 887 21 1045 80 S1217 204 1339 -66" stroke="url(#wave)"/>
+    <path d="M826 316 C966 204 894 26 1052 85 S1224 202 1346 -71" stroke="url(#wave)"/>
+    <path d="M833 321 C973 202.75 901 31 1059 90 S1231 200 1353 -76" stroke="url(#wave)"/>
+    <path d="M840 326 C980 201.5 908 36 1066 95 S1238 198 1360 -81" stroke="url(#wave)"/>
+    <path d="M847 331 C987 200.25 915 41 1073 100 S1245 196 1367 -86" stroke="url(#wave)"/>
+    <path d="M854 336 C994 199 922 46 1080 105 S1252 194 1374 -91" stroke="url(#wave)"/>
+    <path d="M861 341 C1001 197.75 929 51 1087 110 S1259 192 1381 -96" stroke="url(#wave)"/>
+    <path d="M868 346 C1008 196.5 936 56 1094 115 S1266 190 1388 -101" stroke="url(#wave)"/>
+    <path d="M875 351 C1015 195.25 943 61 1101 120 S1273 188 1395 -106" stroke="url(#wave)"/>
+    <path d="M882 356 C1022 194 950 66 1108 125 S1280 186 1402 -111" stroke="url(#wave)"/>
+    <path d="M889 361 C1029 192.75 957 71 1115 130 S1287 184 1409 -116" stroke="url(#wave)"/>
+    <path d="M896 366 C1036 191.5 964 76 1122 135 S1294 182 1416 -121" stroke="url(#wave)"/>
+    <path d="M903 371 C1043 190.25 971 81 1129 140 S1301 180 1423 -126" stroke="url(#wave)"/>
+    <path d="M910 376 C1050 189 978 86 1136 145 S1308 178 1430 -131" stroke="url(#wave)"/>
+    <path d="M917 381 C1057 187.75 985 91 1143 150 S1315 176 1437 -136" stroke="url(#wave)"/>
+    <path d="M924 386 C1064 186.5 992 96 1150 155 S1322 174 1444 -141" stroke="url(#wave)"/>
+    <path d="M931 391 C1071 185.25 999 101 1157 160 S1329 172 1451 -146" stroke="url(#wave)"/>
+    <path d="M938 396 C1078 184 1006 106 1164 165 S1336 170 1458 -151" stroke="url(#wave)"/>
+    <path d="M945 401 C1085 182.75 1013 111 1171 170 S1343 168 1465 -156" stroke="url(#wave)"/>
+    <path d="M952 406 C1092 181.5 1020 116 1178 175 S1350 166 1472 -161" stroke="url(#wave)"/>
+    <path d="M959 411 C1099 180.25 1027 121 1185 180 S1357 164 1479 -166" stroke="url(#wave)"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="52" y="112" font-size="64" font-weight="700" letter-spacing="-2" fill="#f5fbff">Farhan Rizki Ridlabillah</text>
+    <text x="55" y="174" font-size="32" font-weight="600" letter-spacing="3" fill="#82efd9">AUTOMATION &amp; DATA</text>
+  </g>
+</svg>
