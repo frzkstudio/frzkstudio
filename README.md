@@ -18,6 +18,7 @@ Each demo runs locally with sample data. No service account or API key is requir
 
 ## Data analysis and machine learning
 
+- **Regression** · [South Jakarta house prices](https://github.com/frzkstudio/jakarta-house-price-prediction) with nearest neighbors and cross-validation
 - **Classification** · [Credit risk scoring](https://github.com/frzkstudio/ML_Credit_Risk_Scoring) and [holiday package bookings](https://github.com/frzkstudio/holiday_package_prediction)
 - **Text and time series** · [Sentiment analysis](https://github.com/frzkstudio/ML_NLP_Sentiment_Analysis) and [stock price forecasting](https://github.com/frzkstudio/ML_Forecasting_Predict_Stock_Prices)
-- **Business intelligence** · [Kimia Farma sales dashboard](https://github.com/frzkstudio/Sales_Analysis_Dashboard)
+- **SQL and dashboards** · [E-commerce order analysis](https://github.com/frzkstudio/Analyze_eCommerce_Performance_Using_SQL) and [Kimia Farma sales dashboard](https://github.com/frzkstudio/Sales_Analysis_Dashboard)
