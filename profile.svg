@@ -1,50 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 242" width="1280" height="242" role="img" aria-labelledby="title">
-  <title id="title">Farhan Rizki Ridlabillah | Automation and Data</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Farhan Rizki Ridlabillah | Automation &amp; Data · Architecture &amp; BIM</title>
+  <desc id="desc">Data points on a line chart lead into an axonometric drawing of a glazed building with a projecting upper floor.</desc>
   <defs>
-    <linearGradient id="base" x2="1" y2="0.1">
-      <stop stop-color="#0d2033"/><stop offset="1" stop-color="#123c4a"/>
+    <linearGradient id="night" x2="1" y2=".2">
+      <stop stop-color="#091d31"/><stop offset="1" stop-color="#103c4b"/>
     </linearGradient>
-    <linearGradient id="wave" x2="1" y2="0.25">
-      <stop stop-color="#72d1ff"/><stop offset=".47" stop-color="#70f0cf"/><stop offset="1" stop-color="#3da5ee"/>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#23788a"/><stop offset="1" stop-color="#12344b"/>
     </linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M0 36V0H36" fill="none" stroke="#b3e6ef" stroke-opacity=".14" stroke-width="1"/>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#85dbeb" stroke-opacity=".16"/>
+    </pattern>
+    <pattern id="bays" width="23" height="40" patternUnits="userSpaceOnUse">
+      <rect width="23" height="40" fill="url(#glass)"/>
+      <path d="M0 0V40M0 10H23" fill="none" stroke="#9feee6" stroke-width="1.7"/>
+      <path d="M4 0V40" stroke="#0e3b51" stroke-width="2"/>
+    </pattern>
+    <pattern id="fins" width="9" height="40" patternUnits="userSpaceOnUse">
+      <path d="M1 0V40" stroke="#62c2da" stroke-width="2"/>
     </pattern>
   </defs>
-  <rect width="1280" height="242" fill="url(#base)"/>
-  <rect x="666" width="614" height="242" fill="url(#grid)"/>
-  <g fill="none" stroke-width="1.8">
-    <path d="M770 276 C910 214 838 -14 996 45 S1168 218 1290 -31" stroke="url(#wave)"/>
-    <path d="M777 281 C917 212.75 845 -9 1003 50 S1175 216 1297 -36" stroke="url(#wave)"/>
-    <path d="M784 286 C924 211.5 852 -4 1010 55 S1182 214 1304 -41" stroke="url(#wave)"/>
-    <path d="M791 291 C931 210.25 859 1 1017 60 S1189 212 1311 -46" stroke="url(#wave)"/>
-    <path d="M798 296 C938 209 866 6 1024 65 S1196 210 1318 -51" stroke="url(#wave)"/>
-    <path d="M805 301 C945 207.75 873 11 1031 70 S1203 208 1325 -56" stroke="url(#wave)"/>
-    <path d="M812 306 C952 206.5 880 16 1038 75 S1210 206 1332 -61" stroke="url(#wave)"/>
-    <path d="M819 311 C959 205.25 887 21 1045 80 S1217 204 1339 -66" stroke="url(#wave)"/>
-    <path d="M826 316 C966 204 894 26 1052 85 S1224 202 1346 -71" stroke="url(#wave)"/>
-    <path d="M833 321 C973 202.75 901 31 1059 90 S1231 200 1353 -76" stroke="url(#wave)"/>
-    <path d="M840 326 C980 201.5 908 36 1066 95 S1238 198 1360 -81" stroke="url(#wave)"/>
-    <path d="M847 331 C987 200.25 915 41 1073 100 S1245 196 1367 -86" stroke="url(#wave)"/>
-    <path d="M854 336 C994 199 922 46 1080 105 S1252 194 1374 -91" stroke="url(#wave)"/>
-    <path d="M861 341 C1001 197.75 929 51 1087 110 S1259 192 1381 -96" stroke="url(#wave)"/>
-    <path d="M868 346 C1008 196.5 936 56 1094 115 S1266 190 1388 -101" stroke="url(#wave)"/>
-    <path d="M875 351 C1015 195.25 943 61 1101 120 S1273 188 1395 -106" stroke="url(#wave)"/>
-    <path d="M882 356 C1022 194 950 66 1108 125 S1280 186 1402 -111" stroke="url(#wave)"/>
-    <path d="M889 361 C1029 192.75 957 71 1115 130 S1287 184 1409 -116" stroke="url(#wave)"/>
-    <path d="M896 366 C1036 191.5 964 76 1122 135 S1294 182 1416 -121" stroke="url(#wave)"/>
-    <path d="M903 371 C1043 190.25 971 81 1129 140 S1301 180 1423 -126" stroke="url(#wave)"/>
-    <path d="M910 376 C1050 189 978 86 1136 145 S1308 178 1430 -131" stroke="url(#wave)"/>
-    <path d="M917 381 C1057 187.75 985 91 1143 150 S1315 176 1437 -136" stroke="url(#wave)"/>
-    <path d="M924 386 C1064 186.5 992 96 1150 155 S1322 174 1444 -141" stroke="url(#wave)"/>
-    <path d="M931 391 C1071 185.25 999 101 1157 160 S1329 172 1451 -146" stroke="url(#wave)"/>
-    <path d="M938 396 C1078 184 1006 106 1164 165 S1336 170 1458 -151" stroke="url(#wave)"/>
-    <path d="M945 401 C1085 182.75 1013 111 1171 170 S1343 168 1465 -156" stroke="url(#wave)"/>
-    <path d="M952 406 C1092 181.5 1020 116 1178 175 S1350 166 1472 -161" stroke="url(#wave)"/>
-    <path d="M959 411 C1099 180.25 1027 121 1185 180 S1357 164 1479 -166" stroke="url(#wave)"/>
+  <rect width="1200" height="300" fill="url(#night)"/>
+  <path d="M655 0H1200V300H560Z" fill="url(#grid)"/>
+  <g fill="none" stroke="#78cddd" opacity=".5" stroke-width="1">
+    <path d="M681 184L1084 305M695 252L1178 83M728 233L1192 70M864 308L1194 192M963 300L1197 218M684 72L1190 224M881 0L1188 92"/>
+    <path d="M748 30V247M978 91V300M1131 30V255M902 2V172" stroke-dasharray="5 5"/>
+    <path d="M718 67V190M714 73H738M714 113H738M714 153H738M714 185H738M752 227L961 290M749 232L755 222M958 295L964 285"/>
+  </g>
+  <g transform="translate(66 11) scale(.93)" stroke-linejoin="round">
+    <path d="M736 198L975 271L1152 209L915 138Z" fill="#133848" stroke="#64c9cf" stroke-width="1.5"/>
+    <path d="M779 206L977 265L1119 215V165L977 215L779 156Z" fill="#092235" stroke="#81ded7" stroke-width="1.5"/>
+    <g transform="matrix(1 .3 0 1 789 166)">
+      <path d="M0 0H172V40H0Z" fill="url(#bays)" stroke="#85d8de"/>
+      <path d="M-18 -5V42M28 -5V42M74 -5V42M120 -5V42M166 -5V42" stroke="#9cebe3" stroke-width="5"/>
+    </g>
+    <g transform="matrix(1 -.35 0 1 977 218)">
+      <path d="M0 0H140V40H0Z" fill="url(#bays)" stroke="#85d8de"/>
+      <path d="M0 -4V47M46 -4V47M92 -4V47M138 -4V47" stroke="#91e9e0" stroke-width="5"/>
+    </g>
+    <g transform="matrix(1 .3 0 1 748 60)">
+      <rect width="230" height="80" fill="url(#bays)" stroke="#a3f3e7" stroke-width="2"/>
+      <path d="M0 40H230" stroke="#70dbd8" stroke-width="4"/>
+      <path d="M23 0V80M92 0V80M161 0V80" stroke="#acefe4" stroke-width="3"/>
+      <path d="M0 80H230V88H0Z" fill="#5bc6c4" stroke="#bdfcef"/>
+      <path d="M96 1H157V79H96Z" fill="#115168"/>
+      <path d="M96 76L157 41H96L157 5" fill="none" stroke="#ffcc83" stroke-width="4"/>
+    </g>
+    <g transform="matrix(1 -.35 0 1 978 129)">
+      <rect width="153" height="80" fill="#0b3046" stroke="#7ee9ea" stroke-width="2"/>
+      <rect width="153" height="80" fill="url(#fins)"/>
+      <path d="M0 40H153M0 80H153V88H0Z" fill="#297f98" stroke="#86e2e6" stroke-width="2"/>
+    </g>
+    <path d="M748 60L901 6.45L1131 75.45L978 129Z" stroke="#acfff1" fill="#1b5968" stroke-width="2"/>
+    <path d="M770 60L901 14L1108 76L978 121Z" fill="#103547" stroke="#77dbc9" stroke-width="1.5"/>
+    <path d="M770 60L978 121L1108 76L901 14Z" fill="url(#grid)"/>
+    <path d="M809 61L899 29L986 55L896 87Z" fill="#23778a" stroke="#90dfda"/>
+    <path d="M809 61V49L899 17L986 43V55L896 87V75Z" fill="#184c61" stroke="#83e8e0"/>
+    <path d="M809 49L899 17L986 43L896 75Z" fill="#367c82" stroke="#a4ede2"/>
+    <path d="M837 57L927 25M866 66L956 34M839 38L926 64M869 27L956 53" fill="none" stroke="#9be3db"/>
   </g>
   <g font-family="Arial, Helvetica, sans-serif">
-    <text x="52" y="112" font-size="64" font-weight="700" letter-spacing="-2" fill="#f5fbff">Farhan Rizki Ridlabillah</text>
-    <text x="55" y="174" font-size="32" font-weight="600" letter-spacing="3" fill="#82efd9">AUTOMATION &amp; DATA</text>
+    <text x="46" y="121" fill="#f4fbff" font-size="60" font-weight="700" letter-spacing="-2">Farhan Rizki Ridlabillah</text>
+    <text x="49" y="179" fill="#86f4d9" font-size="34" font-weight="600">Automation &amp; Data</text>
+    <path d="M376 150V183" stroke="#578897" stroke-width="2"/>
+    <text x="402" y="179" fill="#86f4d9" font-size="34" font-weight="600">Architecture &amp; BIM</text>
+  </g>
+  <g fill="none">
+    <path d="M49 241H725" stroke="#396478"/>
+    <path d="M49 241H337L386 222L457 237L510 216L571 233L634 204L688 222L751 195" stroke="#66dbc9" stroke-width="2.5"/>
+    <path d="M49 251H337L386 237L457 245L510 230L571 248L634 223L688 241L761 210" stroke="#4598b7" stroke-width="1.5"/>
+  </g>
+  <g fill="#ffcc83">
+    <circle cx="337" cy="241" r="4"/><circle cx="386" cy="222" r="4"/><circle cx="457" cy="237" r="4"/><circle cx="510" cy="216" r="4"/><circle cx="571" cy="233" r="4"/><circle cx="634" cy="204" r="4"/><circle cx="688" cy="222" r="4"/>
   </g>
 </svg>
