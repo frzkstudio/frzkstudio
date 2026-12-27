@@ -1,4 +1,4 @@
-<img src="./profile.svg" width="100%" alt="Farhan Rizki Ridlabillah — Automation & Data · Architecture & BIM">
+<img src="./automation-data-architecture-bim.svg" width="100%" alt="Farhan Rizki Ridlabillah — Automation & Data · Architecture & BIM">
 
 [LinkedIn](https://www.linkedin.com/in/farhanrzki/) · [Email](mailto:frzkstudio@gmail.com) · [Architecture portfolio (PDF)](https://github.com/frzkstudio/architecture-bim-portfolio/blob/main/Farhan-Rizki-Architecture-BIM.pdf) · [Portofolio dalam Bahasa Indonesia](https://github.com/frzkstudio/portofolio)
 
