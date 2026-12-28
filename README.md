@@ -20,8 +20,8 @@ A disk monitor keeps its alert level through a restart. Simulate usage falling f
 **04 · [Cross-chain RPC Monitor](https://github.com/frzkstudio/cross-chain-rpc-monitor)** · TypeScript, Node.js<br>
 The client combines duplicate requests and caches responses. In a local simulation, four reads took two network calls, including a retry after HTTP 429.
 
-**05 · [Browser Workflow Panel](https://github.com/frzkstudio/browser-workflow-panel)** · JavaScript, Chrome Manifest V3<br>
-Pause, resume and reset a simulated four-stage media job in a draggable panel. It runs in a browser tab or as a Chrome extension.
+**05 · [Playwright Checkout Lab](https://github.com/frzkstudio/playwright-checkout-lab)** · Playwright, Node.js<br>
+Five end-to-end scenarios cover promotional pricing, an expired offer, recovery without duplicate reservations, competition for the last ticket, and a sold-out mobile view.
 
 **06 · [Architecture & BIM](https://github.com/frzkstudio/architecture-bim-portfolio)** · Revit, SketchUp, LayOut<br>
 I documented a classroom block, an auditorium, a dormitory and a house. [Browse the four sheets](https://github.com/frzkstudio/architecture-bim-portfolio#drawing-gallery) to compare plans, sections and 3D views.
