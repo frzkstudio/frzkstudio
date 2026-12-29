@@ -23,8 +23,8 @@ The client combines duplicate requests and caches responses. In a local simulati
 **05 · [Playwright Checkout Lab](https://github.com/frzkstudio/playwright-checkout-lab)** · Playwright, Node.js<br>
 Five end-to-end scenarios cover promotional pricing, an expired offer, recovery without duplicate reservations, competition for the last ticket, and a sold-out mobile view.
 
-**06 · [Architecture & BIM](https://github.com/frzkstudio/architecture-bim-portfolio)** · Revit, SketchUp, LayOut<br>
-I documented a classroom block, an auditorium, a dormitory and a house. [Browse the four sheets](https://github.com/frzkstudio/architecture-bim-portfolio#drawing-gallery) to compare plans, sections and 3D views.
+**06 · [Architecture & BIM](https://github.com/frzkstudio/architecture-bim-portfolio)** · Revit, LayOut, DED<br>
+I documented a classroom block, auditorium and dormitory in Revit, and prepared the dimensioned DED plans for a two-storey house. [Browse the drawing gallery](https://github.com/frzkstudio/architecture-bim-portfolio#drawing-gallery)
 
 ## More work
 
